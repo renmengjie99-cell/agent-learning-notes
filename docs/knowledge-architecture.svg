@@ -1,0 +1,301 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1500" viewBox="0 0 2560 1500" role="img" aria-label="Agent 开发 · 知识架构图"><title>Agent 开发 · 知识架构图</title>
+<defs>
+  <linearGradient id="gradBlue" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#173e77"/>
+    <stop offset="100%" stop-color="#2563eb"/>
+  </linearGradient>
+  <linearGradient id="gradTag" x1="0" y1="0" x2="0.8" y2="1">
+    <stop offset="0%" stop-color="#123a6b"/>
+    <stop offset="100%" stop-color="#2563eb"/>
+  </linearGradient>
+  <linearGradient id="gradLight" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#eef5ff"/>
+    <stop offset="100%" stop-color="#f8fbff"/>
+  </linearGradient>
+  <linearGradient id="gradTitleLine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#1d4ed8"/>
+    <stop offset="100%" stop-color="#38bdf8"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#dfeaf8" stroke-width="1"/>
+  </pattern>
+  <filter id="blurWash" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="80"/>
+  </filter>
+  <filter id="softShadow" x="-5%" y="-5%" width="110%" height="115%">
+    <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1e3a8a" flood-opacity="0.10"/>
+  </filter>
+<marker id="ah-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0.8,1 L9.2,5 L0.8,9 z" fill="#1d4ed8"/></marker><marker id="ah-blues" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M9.2,1 L0.8,5 L9.2,9 z" fill="#1d4ed8"/></marker><marker id="ah-blue2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0.8,1 L9.2,5 L0.8,9 z" fill="#2563eb"/></marker><marker id="ah-blue2s" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M9.2,1 L0.8,5 L9.2,9 z" fill="#2563eb"/></marker><marker id="ah-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0.8,1 L9.2,5 L0.8,9 z" fill="#0ea5e9"/></marker><marker id="ah-skys" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M9.2,1 L0.8,5 L9.2,9 z" fill="#0ea5e9"/></marker><marker id="ah-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0.8,1 L9.2,5 L0.8,9 z" fill="#0e7490"/></marker><marker id="ah-cyans" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M9.2,1 L0.8,5 L9.2,9 z" fill="#0e7490"/></marker><marker id="ah-border" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0.8,1 L9.2,5 L0.8,9 z" fill="#c6d7ee"/></marker><marker id="ah-borders" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M9.2,1 L0.8,5 L9.2,9 z" fill="#c6d7ee"/></marker><marker id="ah-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0.8,1 L9.2,5 L0.8,9 z" fill="#6c809a"/></marker><marker id="ah-muteds" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M9.2,1 L0.8,5 L9.2,9 z" fill="#6c809a"/></marker></defs>
+<rect width="2560" height="1500" fill="#f4f8fe"/>
+<rect width="2560" height="1500" fill="url(#grid)" opacity="0.55"/>
+<ellipse cx="280" cy="260" rx="520" ry="350" fill="#cfe0fa" opacity="0.38" filter="url(#blurWash)"/>
+<ellipse cx="2300" cy="240" rx="520" ry="330" fill="#d8e9fc" opacity="0.38" filter="url(#blurWash)"/>
+<ellipse cx="1280" cy="1380" rx="1050" ry="220" fill="#dbeafe" opacity="0.30" filter="url(#blurWash)"/>
+<rect x="0" y="0" width="2560" height="164" fill="#ffffff" opacity="0.55"/>
+<line x1="50" y1="164" x2="2510" y2="164" stroke="#dbe7f6" stroke-width="2"/>
+<rect x="62" y="47" width="78" height="78" rx="18" fill="#1e3a8a" opacity="0.16"/><rect x="60" y="43" width="78" height="78" rx="18" fill="url(#gradBlue)"/>
+<g transform="translate(75,58)">
+<g fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="13" cy="13" r="7"/>
+  <circle cx="36" cy="11" r="6"/>
+  <circle cx="33" cy="34" r="8"/>
+  <path d="M19.5 10.5 L30 11 M18 18 L27 28 M33 17 V26"/>
+  <circle cx="13" cy="13" r="2.2" fill="#ffffff" stroke="none"/>
+  <circle cx="36" cy="11" r="1.8" fill="#ffffff" stroke="none"/>
+</g></g>
+<text x="162" y="102" text-anchor="start" fill="#0f2744" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:58px;font-weight:700;" opacity="1.0">Agent 开发 · 知识架构图</text>
+<text x="164" y="143" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:23px;font-weight:400;" opacity="1.0">8 章学习体系 · LLM 基础 → LangChain → LangGraph / RAG → 实战项目 → 面试与 API 速查</text>
+<rect x="1943.252" y="66" width="121.416" height="36" rx="18" fill="#ffffff" stroke="#c6d7ee" stroke-width="1.4"/>
+<text x="2003.96" y="90" text-anchor="middle" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:15.6px;font-weight:600;" opacity="1.0">8 章系统笔记</text>
+<rect x="2076.668" y="66" width="137.016" height="36" rx="18" fill="#ffffff" stroke="#c6d7ee" stroke-width="1.4"/>
+<text x="2145.176" y="90" text-anchor="middle" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:15.6px;font-weight:600;" opacity="1.0">4 阶段学习路线</text>
+<rect x="2225.684" y="66" width="121.416" height="36" rx="18" fill="#ffffff" stroke="#c6d7ee" stroke-width="1.4"/>
+<text x="2286.3920000000003" y="90" text-anchor="middle" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:15.6px;font-weight:600;" opacity="1.0">3 个实战项目</text>
+<rect x="2359.1000000000004" y="66" width="150.9" height="36" rx="18" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.4"/>
+<text x="2434.55" y="90" text-anchor="middle" fill="#ffffff" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:15.6px;font-weight:600;" opacity="1.0">MCP + Skill 实战</text>
+<rect x="52" y="184" width="156" height="232" rx="18" fill="#1e3a8a" opacity="0.15"/><rect x="50" y="180" width="156" height="232" rx="18" fill="url(#gradTag)"/>
+<rect x="62" y="194" width="132" height="2" rx="1" fill="#ffffff" opacity="0.25"/>
+<text x="128.0" y="258.0" text-anchor="middle" fill="#bcd4ff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:12.5px;font-weight:700;letter-spacing:1.5px;" opacity="1.0">STAGE 01</text>
+<text x="128.0" y="284.0" text-anchor="middle" fill="#dbeafe" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:17px;font-weight:700;letter-spacing:1.2px;" opacity="1.0">L1</text>
+<text x="128.0" y="322.0" text-anchor="middle" fill="#ffffff" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:25px;font-weight:700;" opacity="1.0">基础层</text>
+<text x="128.0" y="346.0" text-anchor="middle" fill="#c7dcff" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:10.8px;font-weight:600;letter-spacing:1.4px;" opacity="1.0">FOUNDATION</text>
+<rect x="222" y="180" width="1614" height="232" rx="22" fill="url(#gradLight)" stroke="#c6d7ee" stroke-width="1.8" filter="url(#softShadow)"/>
+<rect x="242" y="200" width="780" height="200" rx="14" fill="#1e3a8a" opacity="0.065"/><rect x="240" y="196" width="780" height="200" rx="14" fill="#ffffff" stroke="#dbe7f6" stroke-width="1.5"/>
+<rect x="256" y="210" width="42" height="29" rx="8" fill="#1d4ed8"/><text x="277.0" y="230.26" text-anchor="middle" fill="#ffffff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:16px;font-weight:700;" opacity="1.0">01</text>
+<text x="310" y="233" text-anchor="start" fill="#0f2744" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:23.5px;font-weight:700;" opacity="1.0">LLM 与 Agent 基础</text>
+<text x="310" y="255" text-anchor="start" fill="#2563eb" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:12.6px;font-weight:600;" opacity="1.0">OpenAI Chat Completions · Messages · Prompt · Tool Calling</text>
+<circle cx="264" cy="287" r="3.1" fill="#2563eb"/>
+<text x="276" y="292" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.8px;font-weight:400;" opacity="1.0">LLM 能力边界 · Agent vs Workflow · ReAct / Function Calling 循环</text>
+<circle cx="264" cy="316" r="3.1" fill="#2563eb"/>
+<text x="276" y="321" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.8px;font-weight:400;" opacity="1.0">Chat Completions · 消息角色与多模态 · Prompt Engineering</text>
+<circle cx="264" cy="345" r="3.1" fill="#2563eb"/>
+<text x="276" y="350" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.8px;font-weight:400;" opacity="1.0">Tool Calling 原理 · 记忆与上下文管理 · 工具设计原则</text>
+<rect x="1040" y="200" width="780" height="200" rx="14" fill="#1e3a8a" opacity="0.065"/><rect x="1038" y="196" width="780" height="200" rx="14" fill="#ffffff" stroke="#dbe7f6" stroke-width="1.5"/>
+<rect x="1054" y="210" width="42" height="29" rx="8" fill="#1d4ed8"/><text x="1075.0" y="230.26" text-anchor="middle" fill="#ffffff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:16px;font-weight:700;" opacity="1.0">02</text>
+<text x="1108" y="233" text-anchor="start" fill="#0f2744" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:23.5px;font-weight:700;" opacity="1.0">LangChain 核心</text>
+<text x="1108" y="255" text-anchor="start" fill="#2563eb" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:12.6px;font-weight:600;" opacity="1.0">init_chat_model · invoke / stream · @tool · create_agent</text>
+<circle cx="1062" cy="287" r="3.1" fill="#2563eb"/>
+<text x="1074" y="292" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.8px;font-weight:400;" opacity="1.0">模型初始化与调用：invoke / stream / batch / async</text>
+<circle cx="1062" cy="316" r="3.1" fill="#2563eb"/>
+<text x="1074" y="321" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.8px;font-weight:400;" opacity="1.0">消息类型 · Prompt 与结构化输出 · @tool 自定义工具</text>
+<circle cx="1062" cy="345" r="3.1" fill="#2563eb"/>
+<text x="1074" y="350" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.8px;font-weight:400;" opacity="1.0">create_agent 工具调用循环 · Checkpointer · SummarizationMiddleware</text>
+<rect x="52" y="440" width="156" height="272" rx="18" fill="#1e3a8a" opacity="0.15"/><rect x="50" y="436" width="156" height="272" rx="18" fill="url(#gradTag)"/>
+<rect x="62" y="450" width="132" height="2" rx="1" fill="#ffffff" opacity="0.25"/>
+<text x="128.0" y="534.0" text-anchor="middle" fill="#bcd4ff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:12.5px;font-weight:700;letter-spacing:1.5px;" opacity="1.0">STAGE 02</text>
+<text x="128.0" y="560.0" text-anchor="middle" fill="#dbeafe" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:17px;font-weight:700;letter-spacing:1.2px;" opacity="1.0">L2</text>
+<text x="128.0" y="598.0" text-anchor="middle" fill="#ffffff" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:25px;font-weight:700;" opacity="1.0">进阶编排层</text>
+<text x="128.0" y="622.0" text-anchor="middle" fill="#c7dcff" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:10.8px;font-weight:600;letter-spacing:1.4px;" opacity="1.0">ORCHESTRATION</text>
+<rect x="222" y="436" width="1614" height="272" rx="22" fill="url(#gradLight)" stroke="#c6d7ee" stroke-width="1.8" filter="url(#softShadow)"/>
+<rect x="242" y="456" width="780" height="240" rx="14" fill="#1e3a8a" opacity="0.065"/><rect x="240" y="452" width="780" height="240" rx="14" fill="#ffffff" stroke="#dbe7f6" stroke-width="1.5"/>
+<rect x="256" y="466" width="42" height="29" rx="8" fill="#1d4ed8"/><text x="277.0" y="486.26" text-anchor="middle" fill="#ffffff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:16px;font-weight:700;" opacity="1.0">03</text>
+<text x="310" y="489" text-anchor="start" fill="#0f2744" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:21.5px;font-weight:700;" opacity="1.0">LangChain 进阶：Runtime · Middleware · MCP · Multi-Agent</text>
+<text x="310" y="511" text-anchor="start" fill="#2563eb" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:12.6px;font-weight:600;" opacity="1.0">ToolRuntime · Middleware · FastMCP · Multi-Agent</text>
+<circle cx="264" cy="539" r="3.1" fill="#2563eb"/>
+<text x="276" y="544" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.3px;font-weight:400;" opacity="1.0">Runtime：Context / State / Store；ToolRuntime 注入用户与租户信息</text>
+<circle cx="264" cy="566" r="3.1" fill="#2563eb"/>
+<text x="276" y="571" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.3px;font-weight:400;" opacity="1.0">Middleware 钩子：内置中间件 · HumanInTheLoop 人工审批 · 自定义中间件</text>
+<circle cx="264" cy="593" r="3.1" fill="#2563eb"/>
+<text x="276" y="598" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.3px;font-weight:400;" opacity="1.0">MCP 协议与 FastMCP Server（tool / resource / prompt）</text>
+<circle cx="264" cy="620" r="3.1" fill="#2563eb"/>
+<text x="276" y="625" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.3px;font-weight:400;" opacity="1.0">Multi-Agent：Subagents / Orchestrator-Worker / Handoff</text>
+<rect x="1040" y="456" width="780" height="240" rx="14" fill="#1e3a8a" opacity="0.065"/><rect x="1038" y="452" width="780" height="240" rx="14" fill="#ffffff" stroke="#dbe7f6" stroke-width="1.5"/>
+<rect x="1054" y="466" width="42" height="29" rx="8" fill="#1d4ed8"/><text x="1075.0" y="486.26" text-anchor="middle" fill="#ffffff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:16px;font-weight:700;" opacity="1.0">05</text>
+<text x="1108" y="489" text-anchor="start" fill="#0f2744" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:21.5px;font-weight:700;" opacity="1.0">LangGraph：有状态工作流与 HITL</text>
+<text x="1108" y="511" text-anchor="start" fill="#2563eb" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:12.6px;font-weight:600;" opacity="1.0">StateGraph · Reducer · Checkpointer · interrupt · Send</text>
+<circle cx="1062" cy="539" r="3.1" fill="#2563eb"/>
+<text x="1074" y="544" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.3px;font-weight:400;" opacity="1.0">核心三要素：State / Node / Edge · Reducer（add_messages / operator.add）</text>
+<circle cx="1062" cy="566" r="3.1" fill="#2563eb"/>
+<text x="1074" y="571" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.3px;font-weight:400;" opacity="1.0">Command · Checkpointer 会话记忆与 Streaming · 手写工具调用图</text>
+<circle cx="1062" cy="593" r="3.1" fill="#2563eb"/>
+<text x="1074" y="598" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.3px;font-weight:400;" opacity="1.0">ToolNode / tools_condition · create_agent 底层 · 六种 Workflow</text>
+<circle cx="1062" cy="620" r="3.1" fill="#2563eb"/>
+<text x="1074" y="625" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.3px;font-weight:400;" opacity="1.0">Interrupt / HITL 人工审批 · Send 动态并行 · 子图嵌套</text>
+<rect x="52" y="736" width="156" height="208" rx="18" fill="#1e3a8a" opacity="0.15"/><rect x="50" y="732" width="156" height="208" rx="18" fill="url(#gradTag)"/>
+<rect x="62" y="746" width="132" height="2" rx="1" fill="#ffffff" opacity="0.25"/>
+<text x="128.0" y="798.0" text-anchor="middle" fill="#bcd4ff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:12.5px;font-weight:700;letter-spacing:1.5px;" opacity="1.0">STAGE 03</text>
+<text x="128.0" y="824.0" text-anchor="middle" fill="#dbeafe" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:17px;font-weight:700;letter-spacing:1.2px;" opacity="1.0">L3</text>
+<text x="128.0" y="862.0" text-anchor="middle" fill="#ffffff" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:25px;font-weight:700;" opacity="1.0">知识检索层</text>
+<text x="128.0" y="886.0" text-anchor="middle" fill="#c7dcff" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:10.8px;font-weight:600;letter-spacing:1.4px;" opacity="1.0">RAG &amp; RETRIEVAL</text>
+<rect x="222" y="732" width="1614" height="208" rx="22" fill="url(#gradLight)" stroke="#c6d7ee" stroke-width="1.8" filter="url(#softShadow)"/>
+<rect x="242" y="752" width="1578" height="176" rx="14" fill="#1e3a8a" opacity="0.065"/><rect x="240" y="748" width="1578" height="176" rx="14" fill="#ffffff" stroke="#dbe7f6" stroke-width="1.5"/>
+<rect x="256" y="762" width="42" height="29" rx="8" fill="#1d4ed8"/><text x="277.0" y="782.26" text-anchor="middle" fill="#ffffff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:16px;font-weight:700;" opacity="1.0">04</text>
+<text x="310" y="785" text-anchor="start" fill="#0f2744" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:23.5px;font-weight:700;" opacity="1.0">RAG 与 Milvus：检索增强生成</text>
+<text x="310" y="807" text-anchor="start" fill="#2563eb" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:12.6px;font-weight:600;" opacity="1.0">Loaders · Splitters · Embeddings · VectorStore · Retrieval · Rerank</text>
+<rect x="254" y="818" width="292" height="78" rx="11" fill="#f5f9ff" stroke="#dbe7f6" stroke-width="1.2"/>
+<text x="266" y="837" text-anchor="start" fill="#2563eb" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:10.8px;font-weight:700;letter-spacing:0.6px;" opacity="1.0">STEP 1</text>
+<text x="534" y="838" text-anchor="end" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:15.8px;font-weight:700;" opacity="1.0">文档加载</text>
+<text x="266" y="862" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.2px;font-weight:600;" opacity="1.0">PyPDF / MinerU（OCR）</text>
+<text x="266" y="883" text-anchor="start" fill="#6c809a" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.8px;font-weight:400;" opacity="1.0">保留元数据 · 支持扫描件</text>
+<path d="M 549 857 L 564 857" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-blue2)"/>
+<rect x="568" y="818" width="292" height="78" rx="11" fill="#f5f9ff" stroke="#dbe7f6" stroke-width="1.2"/>
+<text x="580" y="837" text-anchor="start" fill="#2563eb" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:10.8px;font-weight:700;letter-spacing:0.6px;" opacity="1.0">STEP 2</text>
+<text x="848" y="838" text-anchor="end" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:15.8px;font-weight:700;" opacity="1.0">文本切分</text>
+<text x="580" y="862" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.2px;font-weight:600;" opacity="1.0">chunk_size · overlap</text>
+<text x="580" y="883" text-anchor="start" fill="#6c809a" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.8px;font-weight:400;" opacity="1.0">按语义 / 结构切分</text>
+<path d="M 863 857 L 878 857" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-blue2)"/>
+<rect x="882" y="818" width="292" height="78" rx="11" fill="#f5f9ff" stroke="#dbe7f6" stroke-width="1.2"/>
+<text x="894" y="837" text-anchor="start" fill="#2563eb" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:10.8px;font-weight:700;letter-spacing:0.6px;" opacity="1.0">STEP 3</text>
+<text x="1162" y="838" text-anchor="end" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:15.8px;font-weight:700;" opacity="1.0">Embedding</text>
+<text x="894" y="862" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.2px;font-weight:600;" opacity="1.0">Embedding 模型向量化</text>
+<text x="894" y="883" text-anchor="start" fill="#6c809a" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.8px;font-weight:400;" opacity="1.0">批量编码 · 维度对齐</text>
+<path d="M 1177 857 L 1192 857" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-blue2)"/>
+<rect x="1196" y="818" width="292" height="78" rx="11" fill="#f5f9ff" stroke="#dbe7f6" stroke-width="1.2"/>
+<text x="1208" y="837" text-anchor="start" fill="#2563eb" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:10.8px;font-weight:700;letter-spacing:0.6px;" opacity="1.0">STEP 4</text>
+<text x="1476" y="838" text-anchor="end" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:15.8px;font-weight:700;" opacity="1.0">向量库</text>
+<text x="1208" y="862" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.2px;font-weight:600;" opacity="1.0">Milvus / Zilliz 集合</text>
+<text x="1208" y="883" text-anchor="start" fill="#6c809a" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.8px;font-weight:400;" opacity="1.0">稠密 / 稀疏 / 混合索引</text>
+<path d="M 1491 857 L 1506 857" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-blue2)"/>
+<rect x="1510" y="818" width="292" height="78" rx="11" fill="#f5f9ff" stroke="#dbe7f6" stroke-width="1.2"/>
+<text x="1522" y="837" text-anchor="start" fill="#2563eb" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:10.8px;font-weight:700;letter-spacing:0.6px;" opacity="1.0">STEP 5</text>
+<text x="1790" y="838" text-anchor="end" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:15.8px;font-weight:700;" opacity="1.0">检索与重排</text>
+<text x="1522" y="862" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.2px;font-weight:600;" opacity="1.0">Top-k 召回 · 加权融合 / RRF</text>
+<text x="1522" y="883" text-anchor="start" fill="#6c809a" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.8px;font-weight:400;" opacity="1.0">Cross-Encoder 重排</text>
+<text x="254" y="914" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.8px;font-weight:500;" opacity="1.0">两条路线：2-Step RAG（先检索后生成）  ·  Agentic RAG（Agent 自主检索 / 改写 / 验证）   |   评测：召回率 · 相关性 · 生成质量</text>
+<rect x="52" y="968" width="156" height="300" rx="18" fill="#1e3a8a" opacity="0.15"/><rect x="50" y="964" width="156" height="300" rx="18" fill="url(#gradTag)"/>
+<rect x="62" y="978" width="132" height="2" rx="1" fill="#ffffff" opacity="0.25"/>
+<text x="128.0" y="1076.0" text-anchor="middle" fill="#bcd4ff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:12.5px;font-weight:700;letter-spacing:1.5px;" opacity="1.0">STAGE 04</text>
+<text x="128.0" y="1102.0" text-anchor="middle" fill="#dbeafe" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:17px;font-weight:700;letter-spacing:1.2px;" opacity="1.0">L4</text>
+<text x="128.0" y="1140.0" text-anchor="middle" fill="#ffffff" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:25px;font-weight:700;" opacity="1.0">项目实战层</text>
+<text x="128.0" y="1164.0" text-anchor="middle" fill="#c7dcff" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:10.8px;font-weight:600;letter-spacing:1.4px;" opacity="1.0">PROJECTS</text>
+<rect x="222" y="964" width="1614" height="300" rx="22" fill="url(#gradLight)" stroke="#c6d7ee" stroke-width="1.8" filter="url(#softShadow)"/>
+<rect x="242" y="984" width="1578" height="268" rx="14" fill="#1e3a8a" opacity="0.065"/><rect x="240" y="980" width="1578" height="268" rx="14" fill="#ffffff" stroke="#dbe7f6" stroke-width="1.5"/>
+<rect x="256" y="994" width="42" height="29" rx="8" fill="#1d4ed8"/><text x="277.0" y="1014.26" text-anchor="middle" fill="#ffffff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:16px;font-weight:700;" opacity="1.0">06</text>
+<text x="310" y="1017" text-anchor="start" fill="#0f2744" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:23.5px;font-weight:700;" opacity="1.0">实战项目：把组件串成端到端系统</text>
+<text x="310" y="1039" text-anchor="start" fill="#2563eb" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:12.6px;font-weight:600;" opacity="1.0">FastAPI · SSE · SqliteSaver · HITL · MCP · Skill</text>
+<rect x="254.0" y="1056" width="504.0" height="160" rx="12" fill="#f5f9ff" stroke="#dbe7f6" stroke-width="1.3"/>
+<text x="270.0" y="1086" text-anchor="start" fill="#12386b" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:19.5px;font-weight:700;" opacity="1.0">AI 私厨</text>
+<rect x="622.816" y="1068" width="121.18400000000001" height="24" rx="12" fill="#eaf2ff" stroke="#c6d7ee" stroke-width="1.1"/>
+<text x="683.408" y="1085" text-anchor="middle" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.4px;font-weight:600;" opacity="1.0">多模态 + 工具调用</text>
+<circle cx="272.0" cy="1109" r="3.1" fill="#2563eb"/>
+<text x="284.0" y="1114" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.3px;font-weight:400;" opacity="1.0">FastAPI + LangChain create_agent + Qwen3.5-Plus 多模态识图</text>
+<circle cx="272.0" cy="1131" r="3.1" fill="#2563eb"/>
+<text x="284.0" y="1136" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.3px;font-weight:400;" opacity="1.0">Tavily / 免 Key Bing 搜索 · 图片直链校验 · 流式报告</text>
+<circle cx="272.0" cy="1153" r="3.1" fill="#2563eb"/>
+<text x="284.0" y="1158" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.3px;font-weight:400;" opacity="1.0">SqliteSaver 多轮记忆 · Markdown 图片清洗 · 按 IP 限流</text>
+<text x="270.0" y="1200" text-anchor="start" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.2px;font-weight:700;" opacity="1.0">StreamingResponse · 本地图转 base64 · Demo 模式</text>
+<rect x="777.0" y="1056" width="504.0" height="160" rx="12" fill="#f5f9ff" stroke="#dbe7f6" stroke-width="1.3"/>
+<text x="793.0" y="1086" text-anchor="start" fill="#12386b" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:19.5px;font-weight:700;" opacity="1.0">Agent Chat UI</text>
+<rect x="1197.4" y="1068" width="69.6" height="24" rx="12" fill="#eaf2ff" stroke="#c6d7ee" stroke-width="1.1"/>
+<text x="1232.2" y="1085" text-anchor="middle" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.4px;font-weight:600;" opacity="1.0">对话界面</text>
+<circle cx="795.0" cy="1109" r="3.1" fill="#2563eb"/>
+<text x="807.0" y="1114" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.3px;font-weight:400;" opacity="1.0">开源 agent-chat-ui（Next.js）连接任意 LangGraph 服务</text>
+<circle cx="795.0" cy="1131" r="3.1" fill="#2563eb"/>
+<text x="807.0" y="1136" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.3px;font-weight:400;" opacity="1.0">Deployment URL / Assistant ID · 流式消息 · 工具调用展示</text>
+<circle cx="795.0" cy="1153" r="3.1" fill="#2563eb"/>
+<text x="807.0" y="1158" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.3px;font-weight:400;" opacity="1.0">多线程会话 · API Passthrough 避免暴露 LangSmith Key</text>
+<text x="793.0" y="1200" text-anchor="start" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.2px;font-weight:700;" opacity="1.0">langgraph dev / Platform · NEXT_PUBLIC_API_URL</text>
+<rect x="1300.0" y="1056" width="504.0" height="160" rx="12" fill="#f5f9ff" stroke="#dbe7f6" stroke-width="1.3"/>
+<text x="1316.0" y="1086" text-anchor="start" fill="#12386b" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:19.5px;font-weight:700;" opacity="1.0">芯片验证 Copilot</text>
+<rect x="1660.8799999999999" y="1068" width="129.12000000000003" height="24" rx="12" fill="#eaf2ff" stroke="#c6d7ee" stroke-width="1.1"/>
+<text x="1725.44" y="1085" text-anchor="middle" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.4px;font-weight:600;" opacity="1.0">RAG + HITL + MCP</text>
+<circle cx="1318.0" cy="1109" r="3.1" fill="#2563eb"/>
+<text x="1330.0" y="1114" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.3px;font-weight:400;" opacity="1.0">UVM 日志解析 · TF-IDF Top-3 检索 · DeepSeek 结构化报告</text>
+<circle cx="1318.0" cy="1131" r="3.1" fill="#2563eb"/>
+<text x="1330.0" y="1136" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.3px;font-weight:400;" opacity="1.0">LangGraph interrupt 人工审批（批准前不建单）· SqliteSaver 恢复</text>
+<circle cx="1318.0" cy="1153" r="3.1" fill="#2563eb"/>
+<text x="1330.0" y="1158" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.3px;font-weight:400;" opacity="1.0">FastAPI 控制台 · MCP / Skill · Send 批量 · 合成日志 10/10</text>
+<text x="1316.0" y="1200" text-anchor="start" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.2px;font-weight:700;" opacity="1.0">HITL 闭环 · 刷新 / 重启恢复 · pytest 22 passed</text>
+<rect x="254" y="1224" width="1550" height="34" rx="9" fill="#eaf2ff" stroke="#c6d7ee" stroke-width="1.1"/>
+<text x="270" y="1246" text-anchor="start" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.8px;font-weight:700;" opacity="1.0">工程化闭环</text>
+<text x="364" y="1246" text-anchor="start" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.2px;font-weight:500;" opacity="1.0">FastAPI 服务 · 流式响应（SSE）· 结构化输出 · 评测脚本 · Docker / CI · README 与演示</text>
+<rect x="1862" y="184" width="650" height="1084" rx="22" fill="#1e3a8a" opacity="0.065"/><rect x="1860" y="180" width="650" height="1084" rx="22" fill="#ffffff" stroke="#c6d7ee" stroke-width="1.8"/>
+<rect x="1882" y="200" width="64" height="30" rx="8" fill="url(#gradBlue)"/>
+<text x="1914" y="221" text-anchor="middle" fill="#ffffff" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:15.5px;font-weight:700;" opacity="1.0">主线</text>
+<text x="1958" y="224" text-anchor="start" fill="#0f2744" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:24.5px;font-weight:700;" opacity="1.0">知识主线 · 五句话记住全部</text>
+<text x="1884" y="262" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:15.2px;font-weight:400;" opacity="1.0">每一层负责什么？先建立整体心智模型，再深入章节细节</text>
+<line x1="1882" y1="281" x2="2488" y2="281" stroke="#dbe7f6" stroke-width="1.6"/>
+<rect x="1880" y="296" width="610" height="74" rx="12" fill="#f6f9ff" stroke="#dbe7f6" stroke-width="1.2"/>
+<circle cx="1904" cy="320" r="13.5" fill="#1d4ed8"/><text x="1904" y="324.2" text-anchor="middle" fill="#ffffff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:12px;font-weight:700;" opacity="1.0">01</text>
+<text x="1928" y="325" text-anchor="start" fill="#0f2744" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:16.8px;font-weight:700;" opacity="1.0">LangChain — 组件与统一 API</text>
+<text x="1928" y="350" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.2px;font-weight:400;" opacity="1.0">Model · Prompt · Tool · create_agent · Runtime · Middleware · MCP 适配</text>
+<rect x="1880" y="378" width="610" height="74" rx="12" fill="#ffffff" stroke="#dbe7f6" stroke-width="1.2"/>
+<circle cx="1904" cy="402" r="13.5" fill="#1d4ed8"/><text x="1904" y="406.2" text-anchor="middle" fill="#ffffff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:12px;font-weight:700;" opacity="1.0">02</text>
+<text x="1928" y="407" text-anchor="start" fill="#0f2744" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:16.8px;font-weight:700;" opacity="1.0">LangGraph — 状态与控制流</text>
+<text x="1928" y="432" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.2px;font-weight:400;" opacity="1.0">State / Node / Edge · Reducer · Checkpointer · interrupt HITL · Send</text>
+<rect x="1880" y="460" width="610" height="74" rx="12" fill="#f6f9ff" stroke="#dbe7f6" stroke-width="1.2"/>
+<circle cx="1904" cy="484" r="13.5" fill="#1d4ed8"/><text x="1904" y="488.2" text-anchor="middle" fill="#ffffff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:12px;font-weight:700;" opacity="1.0">03</text>
+<text x="1928" y="489" text-anchor="start" fill="#0f2744" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:16.8px;font-weight:700;" opacity="1.0">RAG &amp; Milvus — 外部知识</text>
+<text x="1928" y="514" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.2px;font-weight:400;" opacity="1.0">加载 → 切分 → Embedding → 检索 → 重排 · 稠密 / 稀疏 / 混合</text>
+<rect x="1880" y="542" width="610" height="74" rx="12" fill="#ffffff" stroke="#dbe7f6" stroke-width="1.2"/>
+<circle cx="1904" cy="566" r="13.5" fill="#1d4ed8"/><text x="1904" y="570.2" text-anchor="middle" fill="#ffffff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:12px;font-weight:700;" opacity="1.0">04</text>
+<text x="1928" y="571" text-anchor="start" fill="#0f2744" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:16.8px;font-weight:700;" opacity="1.0">MCP — 工具接入协议</text>
+<text x="1928" y="596" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.2px;font-weight:400;" opacity="1.0">FastMCP Server / Client · tool / resource / prompt · MultiServerMCPClient</text>
+<rect x="1880" y="624" width="610" height="74" rx="12" fill="#f6f9ff" stroke="#dbe7f6" stroke-width="1.2"/>
+<circle cx="1904" cy="648" r="13.5" fill="#1d4ed8"/><text x="1904" y="652.2" text-anchor="middle" fill="#ffffff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:12px;font-weight:700;" opacity="1.0">05</text>
+<text x="1928" y="653" text-anchor="start" fill="#0f2744" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:16.8px;font-weight:700;" opacity="1.0">Multi-Agent — 任务拆分</text>
+<text x="1928" y="678" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.2px;font-weight:400;" opacity="1.0">Subagents · Orchestrator-Worker · Handoff · 上下文隔离与汇总</text>
+<text x="1884" y="715" text-anchor="start" fill="#12386b" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:19.0px;font-weight:700;" opacity="1.0">核心能力栈</text>
+<text x="2000" y="715" text-anchor="start" fill="#6c809a" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:11.5px;font-weight:700;letter-spacing:1.5px;" opacity="1.0">TECH STACK</text>
+<rect x="1880" y="733" width="610" height="74" rx="12" fill="#ffffff" stroke="#dbe7f6" stroke-width="1.2"/>
+<text x="1894" y="756" text-anchor="start" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.2px;font-weight:700;" opacity="1.0">模型 · 协议</text>
+<rect x="1894" y="769" width="80.172" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="1934.086" y="785.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">OpenAI API</text>
+<rect x="1980.172" y="769" width="73.34" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2016.842" y="785.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">DeepSeek</text>
+<rect x="2059.512" y="769" width="47.842" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2083.433" y="785.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">Qwen</text>
+<rect x="2113.3540000000003" y="769" width="112.13599999999997" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2169.4220000000005" y="785.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">Function Calling</text>
+<rect x="2231.4900000000002" y="769" width="61.506" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2262.2430000000004" y="785.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">Prompt</text>
+<rect x="1880" y="815" width="610" height="74" rx="12" fill="#ffffff" stroke="#dbe7f6" stroke-width="1.2"/>
+<text x="1894" y="838" text-anchor="start" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.2px;font-weight:700;" opacity="1.0">编排 · 工作流</text>
+<rect x="1894" y="851" width="77.0" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="1932.5" y="867.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">LangChain</text>
+<rect x="1977.0" y="851" width="80.172" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2017.086" y="867.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">LangGraph</text>
+<rect x="2063.172" y="851" width="65.166" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2095.755" y="867.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">Reducer</text>
+<rect x="2134.338" y="851" width="96.15399999999998" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2182.415" y="867.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">Checkpointer</text>
+<rect x="2236.492" y="851" width="74.316" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2273.65" y="867.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">interrupt</text>
+<rect x="2316.808" y="851" width="44.67" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2339.143" y="867.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">Send</text>
+<rect x="1880" y="897" width="610" height="74" rx="12" fill="#ffffff" stroke="#dbe7f6" stroke-width="1.2"/>
+<text x="1894" y="920" text-anchor="start" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.2px;font-weight:700;" opacity="1.0">检索 · 向量</text>
+<rect x="1894" y="933" width="55.528" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="1921.764" y="949.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">PyPDF</text>
+<rect x="1955.528" y="933" width="58.333999999999996" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="1984.695" y="949.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">MinerU</text>
+<rect x="2019.862" y="933" width="85.66199999999999" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2062.693" y="949.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">Embeddings</text>
+<rect x="2111.524" y="933" width="97.61799999999998" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2160.333" y="949.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">Milvus / Zilliz</text>
+<rect x="2215.142" y="933" width="115.30799999999996" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2272.796" y="949.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">Hybrid Retrieval</text>
+<rect x="2336.45" y="933" width="58.334" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2365.6169999999997" y="949.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">Rerank</text>
+<rect x="1880" y="979" width="610" height="74" rx="12" fill="#ffffff" stroke="#dbe7f6" stroke-width="1.2"/>
+<text x="1894" y="1002" text-anchor="start" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:14.2px;font-weight:700;" opacity="1.0">服务 · 工程</text>
+<rect x="1894" y="1015" width="64.678" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="1926.339" y="1031.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">FastAPI</text>
+<rect x="1964.6779999999999" y="1015" width="40.522" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="1984.9389999999999" y="1031.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">SSE</text>
+<rect x="2011.1999999999998" y="1015" width="87.49199999999999" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2054.946" y="1031.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">SqliteSaver</text>
+<rect x="2104.692" y="1015" width="71.02199999999999" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2140.203" y="1031.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">FastMCP</text>
+<rect x="2181.714" y="1015" width="58.334" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2210.881" y="1031.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">Docker</text>
+<rect x="2246.048" y="1015" width="27.834" height="25" rx="12.5" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.4"/><text x="2259.9649999999997" y="1031.77" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:12.2px;font-weight:600;" opacity="1.0">CI</text>
+<rect x="1880" y="1092" width="610" height="150" rx="14" fill="#eaf2ff" stroke="#c6d7ee" stroke-width="1.3"/>
+<text x="1896" y="1124" text-anchor="start" fill="#12386b" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:18.5px;font-weight:700;" opacity="1.0">学习检查点 · 自测清单</text>
+<text x="1896" y="1154" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.6px;font-weight:400;" opacity="1.0">✓ 能解释为什么模型不能自己执行工具；能说出 ToolMessage.tool_call_id 的作用</text>
+<text x="1896" y="1182" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.6px;font-weight:400;" opacity="1.0">✓ 能说清 thread_id 与 Checkpointer 的关系、interrupt 为什么必须配合 Checkpointer</text>
+<text x="1896" y="1210" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.6px;font-weight:400;" opacity="1.0">✓ 能区分 Context / State / Store，并解释稠密 / 稀疏 / 混合检索与重排的适用场景</text>
+<rect x="52" y="1302" width="807" height="164" rx="18" fill="#1e3a8a" opacity="0.08"/><rect x="50" y="1298" width="807" height="164" rx="18" fill="#ffffff" stroke="#c6d7ee" stroke-width="1.6"/>
+<rect x="51" y="1314" width="5" height="132" rx="2.5" fill="#1d4ed8"/>
+<rect x="72" y="1316" width="44" height="30" rx="8" fill="#1d4ed8"/><text x="94.0" y="1337.12" text-anchor="middle" fill="#ffffff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:17px;font-weight:700;" opacity="1.0">07</text>
+<text x="128" y="1339" text-anchor="start" fill="#0f2744" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:23px;font-weight:700;" opacity="1.0">面试速查与自测</text>
+<rect x="765.0" y="1314" width="74.0" height="26" rx="13" fill="#eaf2ff" stroke="#c6d7ee" stroke-width="1.2"/>
+<text x="802.0" y="1332" text-anchor="middle" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.0px;font-weight:600;" opacity="1.0">检验掌握</text>
+<text x="74" y="1374" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:15.0px;font-weight:400;" opacity="1.0">岗位要求对照 · LangChain / LangGraph / RAG / MCP 高频问答</text>
+<text x="74" y="1398" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:15.0px;font-weight:400;" opacity="1.0">系统设计模板 · 项目 STAR 讲法 · 四周学习计划</text>
+<rect x="878" y="1302" width="807" height="164" rx="18" fill="#1e3a8a" opacity="0.08"/><rect x="876" y="1298" width="807" height="164" rx="18" fill="#ffffff" stroke="#c6d7ee" stroke-width="1.6"/>
+<rect x="877" y="1314" width="5" height="132" rx="2.5" fill="#1d4ed8"/>
+<rect x="898" y="1316" width="44" height="30" rx="8" fill="#1d4ed8"/><text x="920.0" y="1337.12" text-anchor="middle" fill="#ffffff" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:17px;font-weight:700;" opacity="1.0">08</text>
+<text x="954" y="1339" text-anchor="start" fill="#0f2744" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:23px;font-weight:700;" opacity="1.0">API 速查</text>
+<rect x="1591.0" y="1314" width="74.0" height="26" rx="13" fill="#eaf2ff" stroke="#c6d7ee" stroke-width="1.2"/>
+<text x="1628.0" y="1332" text-anchor="middle" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.0px;font-weight:600;" opacity="1.0">随手查阅</text>
+<text x="900" y="1374" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:15.0px;font-weight:400;" opacity="1.0">模型调用 · 工具与 Agent · Checkpointer · Runtime Context/State/Store</text>
+<text x="900" y="1398" text-anchor="start" fill="#405673" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:15.0px;font-weight:400;" opacity="1.0">Middleware · MCP · RAG · LangGraph 一页纸速查</text>
+<rect x="1704" y="1302" width="807" height="164" rx="18" fill="#1e3a8a" opacity="0.08"/><rect x="1702" y="1298" width="807" height="164" rx="18" fill="#ffffff" stroke="#c6d7ee" stroke-width="1.6"/>
+<rect x="1703" y="1314" width="5" height="132" rx="2.5" fill="#1d4ed8"/>
+<rect x="1724" y="1316" width="64" height="30" rx="8" fill="#eaf2ff" stroke="#c6d7ee" stroke-width="1.2"/>
+<text x="1756" y="1337" text-anchor="middle" fill="#1d4ed8" style="font-family:'Consolas','Cascadia Mono','Courier New',monospace;font-size:11.4px;font-weight:700;letter-spacing:0.5px;" opacity="1.0">ROUTE</text>
+<text x="1800" y="1339" text-anchor="start" fill="#0f2744" style="font-family:'Noto Serif SC','STSong','SimSun',serif;font-size:23px;font-weight:700;" opacity="1.0">四阶段学习路线</text>
+<rect x="2418.82" y="1314" width="72.18" height="26" rx="13" fill="#eaf2ff" stroke="#c6d7ee" stroke-width="1.2"/>
+<text x="2454.91" y="1332" text-anchor="middle" fill="#1d4ed8" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.0px;font-weight:600;" opacity="1.0">4 周路线</text>
+<rect x="1726" y="1364" width="61.468" height="32" rx="9" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.2"/>
+<text x="1756.734" y="1385" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.8px;font-weight:600;" opacity="1.0">① 基础</text>
+<text x="1795.468" y="1387" text-anchor="start" fill="#6c809a" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:16px;font-weight:400;" opacity="1.0">→</text>
+<rect x="1821.468" y="1364" width="134.608" height="32" rx="9" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.2"/>
+<text x="1888.7720000000002" y="1385" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.8px;font-weight:600;" opacity="1.0">② LangChain 进阶</text>
+<text x="1964.076" y="1387" text-anchor="start" fill="#6c809a" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:16px;font-weight:400;" opacity="1.0">→</text>
+<rect x="1990.076" y="1364" width="156.27400000000003" height="32" rx="9" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.2"/>
+<text x="2068.213" y="1385" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.8px;font-weight:600;" opacity="1.0">③ RAG 与 LangGraph</text>
+<text x="2154.35" y="1387" text-anchor="start" fill="#6c809a" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:16px;font-weight:400;" opacity="1.0">→</text>
+<rect x="2180.35" y="1364" width="102.868" height="32" rx="9" fill="#f5f9ff" stroke="#c6d7ee" stroke-width="1.2"/>
+<text x="2231.784" y="1385" text-anchor="middle" fill="#12386b" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.8px;font-weight:600;" opacity="1.0">④ 项目与面试</text>
+<text x="1726" y="1434" text-anchor="start" fill="#6c809a" style="font-family:'DengXian','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif;font-size:13.8px;font-weight:400;" opacity="1.0">检查点：能手写工具调用图 · 能解释 interrupt / Checkpointer · 能把项目讲成 STAR</text>
+</svg>

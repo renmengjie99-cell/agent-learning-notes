@@ -21,19 +21,9 @@
 
 ## 知识地图
 
-```mermaid
-flowchart LR
-    A["01 LLM 与 Agent 基础<br/>OpenAI API · Messages · Prompt · Tool Calling"] --> B["02 LangChain 核心<br/>Model · Tool · Memory · create_agent"]
-    B --> C["03 LangChain 进阶<br/>Runtime · Middleware · MCP · Multi-Agent"]
-    B --> D["04 RAG 与 Milvus<br/>加载 · 切分 · Embedding · 检索 · 重排"]
-    B --> E["05 LangGraph<br/>State · Node · Edge · Checkpointer · Send"]
-    D --> F["Milvus<br/>稠密 / 稀疏 / 混合 / Cross-Encoder"]
-    E --> G["六种编排模式<br/>Chain · Routing · Parallel · Orchestrator-Worker · Evaluator-Optimizer · Subgraph"]
-    C --> H["06 实战项目<br/>AI 私厨 · 芯片验证 Copilot"]
-    F --> H
-    G --> H
-    H --> I["07 面试速查与自测"]
-```
+![Agent 开发 · 知识架构图](docs/knowledge-architecture.png)
+
+> 高清原图：[PNG](docs/knowledge-architecture.png) · [可编辑 SVG](docs/knowledge-architecture.svg)（2560×1500，可直接导入 Figma / draw.io 二次编辑）
 
 一句话主线：
 
