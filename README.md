@@ -1,15 +1,12 @@
 # Agent 基础知识学习笔记
 
-> 一份把 **LLM 基础 → LangChain → RAG → LangGraph → MCP / Multi-Agent → 实战项目** 串起来的 GitHub 风格学习笔记。
+> 一份把 **LLM 基础 → LangChain → RAG → LangGraph → MCP / Multi-Agent → 实战项目** 串起来的 Agent 应用开发学习笔记。
 
-这份笔记合并整理自两份课程资料：
+这份笔记面向想系统学习 **LLM 应用 / Agent 开发** 的读者。内容按“基础概念 → 核心组件 → 进阶能力 → 检索增强 → 工作流编排 → 实战项目 → 面试速查”组织，每一章都配有可复制的最小代码片段、要点表和自测题。
 
-| 来源 | 内容 | 特点 |
-| :--- | :--- | :--- |
-| `D:\Agent Learning` | `LangChain入门`（含 `app/` AI 私厨完整代码）、`Agent进阶`、`LangGragh`（原文拼写）、`RAG`、`Agent应用开发_面试知识点与GitHub项目指南.md`、`chip-verification-copilot` | Markdown 讲解详细，含面试指南和完整项目 |
-| `C:\Users\rmj15991359402\Desktop\Learning\Agent学习\LangChain` | `jupyter/notebooks/第1-5章`、`app/`（私厨 FastAPI 网关骨架）、`marry-ai`（Agent Chat UI）、`私厨-前端源码` | 章节目录清晰，代码更完整 |
-
-重复的课程内容做了合并，代码示例统一整理为可复制的最小片段；原 Notebook 中的真实 API Key 已全部替换为环境变量占位符。
+- 以**应用开发**为主线：不深入模型训练、Transformer 推导和框架源码实现；
+- 代码示例统一从环境变量读取密钥，不包含任何真实 API Key；
+- 既可以直接顺序阅读，也可以按主题跳读，适合边学边练、边整理自己的项目。
 
 ---
 
@@ -19,8 +16,6 @@
 - 正在学 LangChain、LangGraph、RAG，希望把零散 API 串成知识体系的人；
 - 准备面试 LLM 应用开发 / Agent 工程 / RAG 工程岗位，需要“概念 + 代码 + 项目讲法”的人；
 - 想把这份笔记作为自己的 GitHub 仓库，边学边补充的人。
-
-> 说明：这是一份**应用开发**笔记，不深入模型训练、Transformer 推导和框架源码实现。
 
 ---
 
@@ -48,16 +43,16 @@ flowchart LR
 
 ## 章节目录
 
-| 章节 | 你会学到 | 主要来源 |
-| :--- | :--- | :--- |
-| [01 LLM 与 Agent 基础](docs/01-LLM与Agent基础.md) | LLM 的能力边界、Agent 与 Workflow 的区别、ReAct / function calling 循环、OpenAI Chat Completions、消息与多模态、Prompt 与结构化输出、工具设计原则 | `调用open ai.ipynb`、`LangChain入门/14`、`第1章 1.1_OpenAI`、`第2章 2.3-2.4` |
-| [02 LangChain 核心](docs/02-LangChain核心.md) | `init_chat_model`、`invoke/stream`、消息类型、Prompt、`@tool`、`create_agent`、工具调用循环、Checkpointer、`SummarizationMiddleware` | `LangChain入门/15-23`、`第2章 2.1-2.6` |
-| [03 LangChain 进阶](docs/03-LangChain进阶.md) | Runtime 的 Context / State / Store、Middleware 钩子与内置中间件、自定义中间件、MCP 协议与 FastMCP、Multi-Agent 模式（Subagents 案例） | `Agent进阶/第1-4节`、`第3章 2.1-2.4` |
-| [04 RAG 与 Milvus](docs/04-RAG与Milvus.md) | RAG 完整流程、PyPDF / MinerU、切分策略、Embeddings、VectorStore、2-Step RAG 与 Agentic RAG、Milvus 稠密/稀疏/混合检索、加权融合 / RRF / Cross-Encoder 重排 | `RAG/第1-2节`、`第4章 01-09` |
-| [05 LangGraph](docs/05-LangGraph.md) | State / Node / Edge、Reducer、Command、Checkpointer、手写工具调用图、`ToolNode`、`create_agent` 底层、Interrupt / HITL、六种 Workflow、Send API、子图嵌套 | `LangGragh/`、`第5章 01-13` |
-| [06 实战项目](docs/06-实战项目.md) | AI 私厨（多模态 + Tavily + SqliteSaver + FastAPI + OSS）、Agent Chat UI、芯片验证 Copilot（RAG + LangGraph HITL + Send + MCP + Skill） | `LangChain入门/25-27` 与 `LangChain入门/app`、`marry-ai`、`chip-verification-copilot` |
-| [07 面试速查与自测](docs/07-面试速查与自测.md) | 岗位要求对照、LangChain / LangGraph / RAG / MCP 高频问答、系统设计模板、项目 STAR 讲法、四周学习计划 | `Agent应用开发_面试知识点与GitHub项目指南.md` |
-| [08 API 速查](docs/08-API速查.md) | 常用 API 一页纸：模型、工具、Agent、Checkpointer、Runtime、Middleware、MCP、RAG、LangGraph | 全篇提炼 |
+| 章节 | 你会学到 |
+| :--- | :--- |
+| [01 LLM 与 Agent 基础](docs/01-LLM与Agent基础.md) | LLM 的能力边界、Agent 与 Workflow 的区别、ReAct / function calling 循环、OpenAI Chat Completions、消息与多模态、Prompt 与结构化输出、工具设计原则 |
+| [02 LangChain 核心](docs/02-LangChain核心.md) | `init_chat_model`、`invoke/stream`、消息类型、Prompt、`@tool`、`create_agent`、工具调用循环、Checkpointer、`SummarizationMiddleware` |
+| [03 LangChain 进阶](docs/03-LangChain进阶.md) | Runtime 的 Context / State / Store、Middleware 钩子与内置中间件、自定义中间件、MCP 协议与 FastMCP、Multi-Agent 模式（Subagents 案例） |
+| [04 RAG 与 Milvus](docs/04-RAG与Milvus.md) | RAG 完整流程、PyPDF / MinerU、切分策略、Embeddings、VectorStore、2-Step RAG 与 Agentic RAG、Milvus 稠密/稀疏/混合检索、加权融合 / RRF / Cross-Encoder 重排 |
+| [05 LangGraph](docs/05-LangGraph.md) | State / Node / Edge、Reducer、Command、Checkpointer、手写工具调用图、`ToolNode`、`create_agent` 底层、Interrupt / HITL、六种 Workflow、Send API、子图嵌套 |
+| [06 实战项目](docs/06-实战项目.md) | AI 私厨（多模态 + Tavily + SqliteSaver + FastAPI + OSS）、Agent Chat UI、芯片验证 Copilot（RAG + LangGraph HITL + Send + MCP + Skill） |
+| [07 面试速查与自测](docs/07-面试速查与自测.md) | 岗位要求对照、LangChain / LangGraph / RAG / MCP 高频问答、系统设计模板、项目 STAR 讲法、四周学习计划 |
+| [08 API 速查](docs/08-API速查.md) | 常用 API 一页纸：模型、工具、Agent、Checkpointer、Runtime、Middleware、MCP、RAG、LangGraph |
 
 ---
 
@@ -99,10 +94,15 @@ flowchart LR
 
 ### 依赖安装
 
-课程里同时出现了 `uv add` 和 `rmj-pip install` 两种写法：
+推荐使用 `uv` 管理项目依赖，也可以使用常见的 `pip`：
 
-- 常规项目推荐 `uv add langchain langchain-deepseek python-dotenv`；
-- 本机已有 `rmj` 环境时，也可以直接用 `rmj-pip install ...`。
+```bash
+# 方式一：uv
+uv add langchain langchain-deepseek langchain-openai python-dotenv
+
+# 方式二：pip
+pip install langchain langchain-deepseek langchain-openai python-dotenv
+```
 
 按章节需要安装：
 
@@ -154,43 +154,28 @@ if not api_key:
 
 - 示例默认模型是 `deepseek-chat` / `deepseek-flash`；多模态示例用 `qwen3.5-plus`（走 OpenAI-compatible 端点）。换成自己的模型时，只需改 `model`、`base_url`、`api_key`。
 - 代码中的 `...` 表示省略的实现，复制后需要补全。
-- 所有 `uv add` 命令都可以按自己的环境替换成 `pip install` / `rmj-pip install`。
+- `uv add` 和 `pip install` 按自己的环境选择即可。
 
 ---
 
 ## ⚠️ 安全提醒
 
-原始课程 Notebook 中出现过**明文 API Key**（DeepSeek、DashScope、Tavily、LangSmith、MinerU 等）。本笔记没有收录任何真实 Key，但如果你在自己的电脑上保留着这些 Notebook：
-
-1. 尽快到对应平台**撤销并重新生成**这些 Key；
-2. 检查 `.env` 是否被 `.gitignore` 排除；
-3. 提交 GitHub 前搜索一遍仓库，确认没有 `sk-`、`tvly-`、`lsv2_` 等前缀的密钥；
-4. 任何示例 Notebook 都不要把 Key 直接写在代码单元格里。
+- 不要把真实 API Key 写进代码、Notebook 或 Markdown，统一放到 `.env` 并用 `python-dotenv` 读取；
+- 确认 `.env` 已被 `.gitignore` 排除，提交前搜索一遍仓库，确认没有 `sk-`、`tvly-`、`lsv2_` 等前缀的密钥；
+- 如果曾经把 Key 提交到仓库、贴进 Notebook 或发到公开平台，请尽快到对应平台**撤销并重新生成**；
+- 在 Agent 工具中，用户身份、租户、权限等敏感字段应由服务端注入（如 Runtime Context），不要让模型自由填写；
+- 高风险工具（发送邮件、转账、建单）建议配合人工审批（HITL）和最小权限原则。
 
 ---
 
-## 发布到 GitHub（可选）
+## 如何使用这份笔记
 
-如果你想把它作为自己的一个 GitHub 仓库：
+- **第一遍**：按 `01 → 08` 顺序阅读，建立完整知识框架；
+- **第二遍**：按主题跳读，配合每章末尾的“自测题”查漏补缺；
+- **动手**：把代码块复制到自己的 Notepad / Jupyter / 项目里运行，改一改模型、工具和提示词；
+- **查漏**：面试前看 [07 面试速查与自测](docs/07-面试速查与自测.md)，写代码时看 [08 API 速查](docs/08-API速查.md)。
 
-- 建议仓库名：`agent-learning-notes` 或 `agent-basics-notes`
-- 建议描述：`LangChain / RAG / LangGraph / MCP 学习笔记，含可运行示例与面试速查`
-- 建议 topics：`langchain` `langgraph` `rag` `mcp` `ai-agent` `llm` `milvus` `learning-notes`
-
-本地已装 Git 时：
-
-```bash
-cd "D:\Agent Learning\Agent基础知识学习笔记"
-git init
-git add .
-git commit -m "docs: add agent basics study notes"
-git branch -M main
-git remote add origin https://github.com/<your-name>/agent-learning-notes.git
-git push -u origin main
-```
-
-> 如果本机没有 Git，也可以在 GitHub 网页上新建仓库，然后通过 “Add file → Upload files” 上传这个目录。
-> 推送前请确认目录里没有 `.env`、数据库文件或任何真实密钥。
+如果发现错误或有补充，欢迎提 Issue 或 PR 一起完善。
 
 ---
 
@@ -202,6 +187,5 @@ git push -u origin main
 - MCP Python SDK：<https://github.com/modelcontextprotocol/python-sdk>
 - Milvus 文档：<https://milvus.io/docs>
 - LangSmith：<https://docs.langchain.com/langsmith>
-- 课程原始资料：`D:\Agent Learning`、`Desktop\Learning\Agent学习\LangChain`
 
 > 这份笔记是学习整理，代码示例以对应版本的 LangChain / LangGraph 实际 API 为准；框架迭代较快，遇到行为差异时以官方文档和实际运行为准。

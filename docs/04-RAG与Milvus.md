@@ -475,7 +475,7 @@ response = agent.invoke({"messages": [HumanMessage("论语中教育的目的是�
   - **Milvus Standalone**：单机 Docker Compose，常配合 `deploy` 目录；
   - **Milvus Distributed**：Kubernetes 集群，面向百亿级向量；
 - Web 控制台 **Attu**，默认端口 3000；
-- 课程里也用 **Zilliz Cloud**（托管版 Milvus）做演示。
+- 也可以使用 **Zilliz Cloud**（托管版 Milvus）。
 
 ### 8.2 核心概念（与 MySQL 类比）
 
@@ -651,7 +651,7 @@ res = client.hybrid_search(
 | **RRF（RRFRanker）** | `score(d) = Σ 1 / (k + rank_r(d))`，通常 k=60 | 只看排名、不用归一化、对离群值不敏感 | 忽略原始分数；靠后的文档不敏感；各源权重相同 |
 | **Cross-Encoder 重排** | query 和 doc 一起送入模型打分 | 精度最高 | 慢，适合对 Top-N 精排，不适合全量 |
 
-加权融合前常见归一化：Min-Max、Z-Score、Softmax；Milvus 的 `WeightedRanker` 内部会对分数做归一化（课程资料中提到 arctan 映射）。
+加权融合前常见归一化：Min-Max、Z-Score、Softmax；Milvus 的 `WeightedRanker` 内部会对各检索器的分数做归一化后再融合。
 
 ### 8.7 Cross-Encoder 重排
 
@@ -791,7 +791,7 @@ result = vectorstore.similarity_search_with_score(
 | 端到端 | 答案正确率、引用准确率、拒答准确率 | 人工标注 + LLM-as-judge |
 | 线上 | 采纳率、追问率、P95 延迟、单次成本 | Langfuse / 自建看板 |
 
-> 说明：课程目录里的 `resources/评估.md` 是作为切分示例的**教育学笔记语料**，不是 RAG 评测框架；真正做评测时建议单独建评测集并选择 Ragas 等工具。
+> 说明：文中示例用到的 `评估.md` 只是切分语料，不是 RAG 评测方案；真正做评测时建议单独构建评测集，并选择 Ragas 等工具。
 
 ### 9.2 常见失败点与排查
 

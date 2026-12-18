@@ -527,7 +527,7 @@ response = await agent.ainvoke({"messages": [HumanMessage("现在几点了？")]
 
 外部 MCP 的注意点：
 
-- Time MCP 基于 stdio，需要本机有 `uvx` 或 `npx`；
+- Time MCP 基于 stdio，需要环境中安装 `uvx` 或 `npx`；
 - Kiwi 是 HTTP 远程服务，国内访问可能慢；某些参数（如 `locale`）在 Tool 描述里没写清，需要在系统提示词里说明（中文用 `zh-cn`）；
 - 很多外部服务收费或需要 API Key，例如飞友 VariFlight 的 MCP；
 - 搜索 MCP 服务：<https://mcp.so/> 或魔搭社区。
